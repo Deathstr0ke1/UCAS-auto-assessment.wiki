@@ -1,0 +1,1 @@
+Welcome to the UCAS-auto-assessment wiki!`javascript:(function(){var x = document.getElementsByClassName('required');for(var i = 0; i<x.length;i++){if(i < 105 && i % 5 == 0){x[i].checked=true;}}x[105].textContent="最喜欢老师上课讲各种与课堂相关的趣事，老师上课认真，思路清晰。";x[106].textContent="课堂互动再多一点，必要的时候可以停一下，与学生互动要增多！";})`
